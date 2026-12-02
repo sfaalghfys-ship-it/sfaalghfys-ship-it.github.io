@@ -417,6 +417,29 @@ html[lang="ar"] .rib.r2 .track{letter-spacing:0;font-weight:600}
 html[dir="rtl"] .proj:hover .arrow{transform:scaleX(-1)}
 .arrow:hover{transform:rotate(-45deg)!important}
 html[dir="rtl"] .arrow:hover{transform:scaleX(-1) rotate(-45deg)!important}
+
+/* Portfolio upgrade — highlights & CV */
+.only-ar{display:none}
+html[lang="ar"] .only-en{display:none}
+html[lang="ar"] .only-ar{display:inline}
+.highlights-sec{background:linear-gradient(145deg,var(--navy),#202f4b);color:var(--off)}
+.highlight-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.highlight-card{position:relative;min-height:270px;padding:26px;border:1px solid rgba(250,249,247,.14);border-radius:24px;background:rgba(255,255,255,.045);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;transition:transform .35s,border-color .35s,background .35s}
+.highlight-card:hover{transform:translateY(-7px);border-color:var(--pink);background:rgba(255,255,255,.075)}
+.highlight-card:before{content:"";position:absolute;width:180px;height:180px;border-radius:50%;inset-inline-end:-70px;top:-80px;background:radial-gradient(circle,rgba(232,201,210,.25),transparent 70%)}
+.highlight-mark{width:54px;height:54px;border-radius:17px;display:grid;place-items:center;background:linear-gradient(135deg,var(--pink),var(--lav));color:var(--navy);font-family:var(--serif);font-size:25px;font-weight:700}
+.highlight-card h3{font-family:var(--serif);font-size:27px;font-weight:400;line-height:1.2;margin:22px 0 8px}
+html[lang="ar"] .highlight-card h3{font-family:'Amiri',serif;font-weight:700}
+.highlight-card p{color:#bfc9dc;font-size:14px;line-height:1.8}
+.highlight-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:20px;font-size:12px;color:var(--pink)}
+.highlight-link{display:inline-flex;align-items:center;gap:8px}
+.cv-strip{margin-top:34px;padding:24px 28px;border:1px solid rgba(232,201,210,.3);border-radius:22px;background:rgba(232,201,210,.08);display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.cv-strip p{color:#c4cde0;font-size:14px;margin-top:5px}
+.cv-strip .btn{white-space:nowrap}
+@media(max-width:1050px){.highlight-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.highlight-grid{grid-template-columns:1fr}.highlight-card{min-height:220px}.cv-strip{padding:20px}.cv-strip .btn{width:100%;justify-content:center}}
+@media print{nav,.chat-btn,#chat,#prog,.cur,.cur-ring,.pv,.lang,.no-print{display:none!important}body{background:#fff!important;color:#17243a!important}}
+
 </style>
 </head>
 <body>
@@ -438,6 +461,7 @@ html[dir="rtl"] .arrow:hover{transform:scaleX(-1) rotate(-45deg)!important}
     <a href="#skills" data-i="nav_skills"></a>
     <a href="#certs" data-i="nav_certs"></a>
     <a href="#journey" data-i="nav_journey"></a>
+    <a href="#highlights"><span class="only-en">Highlights</span><span class="only-ar">إنجازاتي</span></a>
   </div>
   <div class="nav-r">
     <button class="lang" id="langBtn">عربي</button>
@@ -538,6 +562,45 @@ html[dir="rtl"] .arrow:hover{transform:scaleX(-1) rotate(-45deg)!important}
       <p class="sec-sub" data-i="jour_s"></p>
     </div>
     <div class="tl" id="timeline"></div>
+  </div>
+</section>
+
+
+<section class="highlights-sec" id="highlights">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <div class="chip-t"><svg class="spark"><use href="#sp"/></svg><span class="only-en">Beyond the Portfolio</span><span class="only-ar">ما وراء الأعمال</span></div>
+        <h2 class="sec-title"><span class="only-en">Selected <em>Highlights</em></span><span class="only-ar">محطات <em>مميزة</em></span></h2>
+      </div>
+      <p class="sec-sub"><span class="only-en">A closer look at the ideas, challenges and outcomes behind my work.</span><span class="only-ar">لمحة عن الأفكار والتحديات والنتائج وراء بعض أعمالي.</span></p>
+    </div>
+    <div class="highlight-grid reveal">
+      <a class="highlight-card" href="#work">
+        <div class="highlight-mark">01</div>
+        <div><h3>Mizan | ميزان</h3><p><span class="only-en">An auction-integrity intelligence layer, built with team kernel.</span><span class="only-ar">طبقة ذكية لتعزيز نزاهة المزادات، طُوّرت مع فريق kernel.</span></p></div>
+        <div class="highlight-foot"><span class="only-en">1st Place · Enfath Innovation</span><span class="only-ar">المركز الأول · إنفاذ ابتكار</span><span>↗</span></div>
+      </a>
+      <a class="highlight-card" href="#work">
+        <div class="highlight-mark">02</div>
+        <div><h3>Sugar Heroes</h3><p><span class="only-en">My graduation project: a playful diabetes-awareness platform for children and parents.</span><span class="only-ar">مشروع تخرجي: منصة توعوية بالسكري للأطفال وأولياء أمورهم بأسلوب تفاعلي.</span></p></div>
+        <div class="highlight-foot"><span class="only-en">Graduation Project</span><span class="only-ar">مشروع التخرج</span><span>↗</span></div>
+      </a>
+      <a class="highlight-card" href="https://thamar-gheid.vercel.app" target="_blank" rel="noopener">
+        <div class="highlight-mark">03</div>
+        <div><h3>Thamar | ثَمَر</h3><p><span class="only-en">A computer-vision and sensor concept to reduce food loss in retail.</span><span class="only-ar">فكرة تجمع الرؤية الحاسوبية والحساسات لتقليل هدر الغذاء في المتاجر.</span></p></div>
+        <div class="highlight-foot"><span class="only-en">Food Loss & Waste Hackathon</span><span class="only-ar">هاكاثون الفقد والهدر الغذائي</span><span>↗</span></div>
+      </a>
+      <a class="highlight-card" href="#work">
+        <div class="highlight-mark">04</div>
+        <div><h3>Sir Tech | سير تك</h3><p><span class="only-en">A smart assistant concept for EV owners, focused on real-world range and heat impact.</span><span class="only-ar">مساعد ذكي لملاك السيارات الكهربائية يركز على المدى الواقعي وتأثير الحرارة.</span></p></div>
+        <div class="highlight-foot"><span class="only-en">Tuwaiq Clubs · The Garage</span><span class="only-ar">أندية طويق · الكراج</span><span>↗</span></div>
+      </a>
+    </div>
+    <div class="cv-strip reveal">
+      <div><strong><span class="only-en">Want the full picture?</span><span class="only-ar">تبين تشوفين سيرتي بشكل كامل؟</span></strong><p><span class="only-en">View my concise, printable CV in Arabic or English.</span><span class="only-ar">اطّلعي على سيرتي الذاتية المختصرة والقابلة للطباعة بالعربي أو الإنجليزي.</span></p></div>
+      <a class="btn pri mag" href="cv.html" target="_blank" rel="noopener"><span class="only-en">View / Save CV</span><span class="only-ar">عرض / حفظ السيرة</span> <span>↗</span></a>
+    </div>
   </div>
 </section>
 
