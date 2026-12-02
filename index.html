@@ -4,7 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#17243A">
-<title>Safa Alghfees — Portfolio</title>
+<title>Safa Alghfees — Web Developer & UI/UX Designer</title>
+<meta name="description" content="Safa Alghfees — Web Developer and UI/UX Designer. Explore web applications, database systems, hackathon projects and Figma prototypes.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -440,6 +441,34 @@ html[lang="ar"] .highlight-card h3{font-family:'Amiri',serif;font-weight:700}
 @media(max-width:600px){.highlight-grid{grid-template-columns:1fr}.highlight-card{min-height:220px}.cv-strip{padding:20px}.cv-strip .btn{width:100%;justify-content:center}}
 @media print{nav,.chat-btn,#chat,#prog,.cur,.cur-ring,.pv,.lang,.no-print{display:none!important}body{background:#fff!important;color:#17243a!important}}
 
+
+/* Creative developer portfolio additions */
+.hero-code{position:absolute;z-index:4;inset-inline-end:5.2vw;top:57%;width:min(450px,36vw);transform:translateY(-2%);padding:0;border:1px solid rgba(232,201,210,.26);border-radius:20px;background:rgba(12,20,34,.82);box-shadow:0 28px 90px -28px rgba(0,0,0,.72);backdrop-filter:blur(18px);overflow:hidden;color:#edf1fa}
+.term-top,.term-bottom{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:rgba(255,255,255,.045);font-size:11px;color:#98a5bc;letter-spacing:.04em}
+.term-top>span{display:flex;gap:5px}.term-top i{width:7px;height:7px;border-radius:50%;background:#e8c9d2}.term-top i:nth-child(2){background:#c7b9e8}.term-top i:nth-child(3){background:#829bcb}.term-top b{font:500 11px 'IBM Plex Sans Arabic',sans-serif;color:#d8deeb}.term-top small{color:#e8c9d2;font-weight:700}
+.hero-code pre{padding:18px 20px 20px;overflow:hidden;font:500 clamp(10px,.92vw,13px)/1.9 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre-wrap;color:#d8deeb}
+.code-purple{color:#d8b5f7}.code-blue{color:#a9c7ff}.code-green{color:#b5e6cf}
+.term-bottom{border-top:1px solid rgba(255,255,255,.07);font-size:10px}.term-bottom i{display:inline-block;width:6px;height:6px;border-radius:50%;background:#9fe3c4;margin-inline-end:5px}
+.build-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;position:relative}
+.build-step{position:relative;min-height:270px;padding:26px 22px;border:1px solid rgba(250,249,247,.13);border-radius:22px;background:rgba(255,255,255,.045);transition:transform .35s,border-color .35s,background .35s}
+.build-step:hover{transform:translateY(-7px);border-color:var(--pink);background:rgba(255,255,255,.075)}
+.step-no{font:600 10px ui-monospace,monospace;letter-spacing:.12em;color:var(--pink)}
+.step-icon{width:54px;height:54px;border-radius:17px;background:linear-gradient(135deg,rgba(232,201,210,.2),rgba(199,185,232,.22));border:1px solid rgba(232,201,210,.22);display:grid;place-items:center;font:500 26px ui-monospace,monospace;color:var(--pink);margin:28px 0 22px}
+.build-step h3{font:400 25px var(--serif);line-height:1.2;margin-bottom:10px}
+html[lang="ar"] .build-step h3{font:700 24px 'Amiri',serif}
+.build-step p{font-size:13px;line-height:1.85;color:#b9c4d8}
+.build-stack{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:26px;padding:18px 22px;border-radius:18px;background:rgba(232,201,210,.09);border:1px solid rgba(232,201,210,.2);font-size:11px;letter-spacing:.1em;color:var(--pink)}
+.build-stack div{display:flex;gap:8px;flex-wrap:wrap}
+.build-stack b{font:600 11px var(--body);letter-spacing:0;color:#edf1fa;padding:6px 11px;border:1px solid rgba(255,255,255,.12);border-radius:99px}
+.proj-media{width:min(390px,100%);aspect-ratio:1.52;border-radius:15px;margin-top:16px;border:1px solid var(--line);background-size:300% 100%;background-repeat:no-repeat;box-shadow:0 14px 35px -22px rgba(0,0,0,.5);transition:transform .35s}
+.proj:hover .proj-media{transform:translateY(-3px)}
+.project-gallery{width:100%;aspect-ratio:1.72;border-radius:16px;margin-bottom:26px;border:1px solid #e7dfe4;background-size:300% 100%;background-repeat:no-repeat;box-shadow:0 15px 40px -20px rgba(23,36,58,.22)}
+.cv-actions{display:flex;gap:9px;flex-wrap:wrap}.cv-actions .btn{font-size:13px;padding:12px 17px}
+.mbox{max-width:780px}.mbox .project-gallery{aspect-ratio:1.82}
+html[lang="ar"] .term-top b{font-family:'IBM Plex Sans Arabic',sans-serif}
+@media(max-width:1050px){.hero-code{position:relative;inset:auto;top:auto;transform:none;width:min(680px,calc(100% - 40px));margin:22px auto 46px}.build-flow{grid-template-columns:repeat(2,minmax(0,1fr))}.build-step{min-height:240px}}
+@media(max-width:600px){.build-flow{grid-template-columns:1fr}.build-step{min-height:unset;padding:22px}.step-icon{margin:18px 0 14px}.build-stack{align-items:flex-start;flex-direction:column}.hero-code pre{font-size:10.5px;padding:14px}.project-gallery{aspect-ratio:1.35}.proj-media{width:100%}.cv-actions{width:100%}.cv-actions .btn{flex:1;justify-content:center}}
+
 </style>
 </head>
 <body>
@@ -461,6 +490,7 @@ html[lang="ar"] .highlight-card h3{font-family:'Amiri',serif;font-weight:700}
     <a href="#skills" data-i="nav_skills"></a>
     <a href="#certs" data-i="nav_certs"></a>
     <a href="#journey" data-i="nav_journey"></a>
+    <a href="#approach"><span class="only-en">Process</span><span class="only-ar">منهجيتي</span></a>
     <a href="#highlights"><span class="only-en">Highlights</span><span class="only-ar">إنجازاتي</span></a>
   </div>
   <div class="nav-r">
@@ -491,10 +521,20 @@ html[lang="ar"] .highlight-card h3{font-family:'Amiri',serif;font-weight:700}
         <span class="status"><span class="dot"></span><span data-i="avail"></span></span>
         <span data-i="loc"></span>
         <a href="https://www.linkedin.com/in/safa-alghfees-854882367" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://github.com/sfaalghfys-ship-it" target="_blank" rel="noopener">GitHub ↗</a>
       </div>
     </div>
-
-    
+  </div>
+  <div class="hero-code reveal" aria-label="Code preview">
+    <div class="term-top"><span><i></i><i></i><i></i></span><b>safa / portfolio.js</b><small>JS</small></div>
+    <pre><code><span class="code-purple">const</span> developer = {
+  <span class="code-blue">focus</span>: [<span class="code-green">"Web Development"</span>, <span class="code-green">"UI/UX"</span>],
+  <span class="code-blue">frontend</span>: [<span class="code-green">"HTML"</span>, <span class="code-green">"CSS"</span>, <span class="code-green">"JavaScript"</span>, <span class="code-green">"React"</span>],
+  <span class="code-blue">backend</span>: [<span class="code-green">"PHP"</span>, <span class="code-green">"MySQL"</span>],
+  <span class="code-blue">design</span>: <span class="code-green">"Figma"</span>,
+  <span class="code-blue">mission</span>: <span class="code-green">"Build with purpose"</span>
+};</code></pre>
+    <div class="term-bottom"><span><i></i> ready to build</span><span>Qassim, Saudi Arabia</span></div>
   </div>
 </header>
 
@@ -540,6 +580,22 @@ html[lang="ar"] .highlight-card h3{font-family:'Amiri',serif;font-weight:700}
     <div class="tools" id="tools"></div>
     <div class="sub-h reveal" data-i="stack_h"></div>
     <div class="skills reveal" id="skillsGrid"></div>
+  </div>
+</section>
+
+<section class="dark approach-sec" id="approach">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><div class="chip-t"><svg class="spark"><use href="#sp"/></svg><span class="only-en">My workflow</span><span class="only-ar">طريقة عملي</span></div><h2 class="sec-title"><span class="only-en">From idea to <em>impact</em></span><span class="only-ar">من الفكرة إلى <em>الأثر</em></span></h2></div>
+      <p class="sec-sub"><span class="only-en">A thoughtful process that connects user needs, design decisions and reliable implementation.</span><span class="only-ar">منهجية تربط احتياج المستخدم بقرارات التصميم والتنفيذ البرمجي الموثوق.</span></p>
+    </div>
+    <div class="build-flow reveal">
+      <article class="build-step"><span class="step-no">01 / DISCOVER</span><div class="step-icon">⌕</div><h3><span class="only-en">Understand</span><span class="only-ar">أفهم المشكلة</span></h3><p><span class="only-en">Identify the user, the real pain point and what success should look like.</span><span class="only-ar">أحدد المستخدم والمشكلة الفعلية وكيف نقيس نجاح الحل.</span></p></article>
+      <article class="build-step"><span class="step-no">02 / DESIGN</span><div class="step-icon">◇</div><h3><span class="only-en">Shape the experience</span><span class="only-ar">أصمم التجربة</span></h3><p><span class="only-en">Map user flows, structure screens and prototype the clearest path.</span><span class="only-ar">أرسم مسارات الاستخدام، وأنظم الشاشات، وأبني نموذجًا أوليًا واضحًا.</span></p></article>
+      <article class="build-step"><span class="step-no">03 / DEVELOP</span><div class="step-icon">{ }</div><h3><span class="only-en">Build the product</span><span class="only-ar">أحوّلها إلى كود</span></h3><p><span class="only-en">Create responsive interfaces, connect data and integrate APIs where needed.</span><span class="only-ar">أطوّر واجهات متجاوبة، وأربط قواعد البيانات وواجهات API عند الحاجة.</span></p></article>
+      <article class="build-step"><span class="step-no">04 / REFINE</span><div class="step-icon">↗</div><h3><span class="only-en">Test & improve</span><span class="only-ar">أختبر وأحسّن</span></h3><p><span class="only-en">Check real flows, fix edge cases and polish accessibility and usability.</span><span class="only-ar">أختبر مسارات الاستخدام، وأعالج الحالات المختلفة، وأحسن سهولة الوصول والتجربة.</span></p></article>
+    </div>
+    <div class="build-stack reveal"><span class="only-en">MY BUILDING BLOCKS</span><span class="only-ar">الأدوات التي أبني بها</span><div><b>HTML</b><b>CSS</b><b>JavaScript</b><b>PHP</b><b>MySQL</b><b>React</b><b>Figma</b><b>Git & GitHub</b></div></div>
   </div>
 </section>
 
@@ -599,7 +655,7 @@ html[lang="ar"] .highlight-card h3{font-family:'Amiri',serif;font-weight:700}
     </div>
     <div class="cv-strip reveal">
       <div><strong><span class="only-en">Want the full picture?</span><span class="only-ar">تبين تشوفين سيرتي بشكل كامل؟</span></strong><p><span class="only-en">View my concise, printable CV in Arabic or English.</span><span class="only-ar">اطّلعي على سيرتي الذاتية المختصرة والقابلة للطباعة بالعربي أو الإنجليزي.</span></p></div>
-      <a class="btn pri mag" href="cv.html" target="_blank" rel="noopener"><span class="only-en">View / Save CV</span><span class="only-ar">عرض / حفظ السيرة</span> <span>↗</span></a>
+      <div class="cv-actions"><a class="btn pri mag" href="cv.html" target="_blank" rel="noopener"><span class="only-en">English CV</span><span class="only-ar">السيرة الإنجليزية</span> <span>↗</span></a><a class="btn mag" href="cv-ar.html" target="_blank" rel="noopener"><span class="only-en">Arabic CV</span><span class="only-ar">السيرة العربية</span> <span>↗</span></a><a class="btn mag" href="Safa_Alghfees_CV.pdf" target="_blank" rel="noopener"><span class="only-en">PDF</span><span class="only-ar">PDF</span> <span>↓</span></a></div>
     </div>
   </div>
 </section>
@@ -634,12 +690,12 @@ html[lang="ar"] .highlight-card h3{font-family:'Amiri',serif;font-weight:700}
 const T={
 en:{nav_home:"Home",talk:"Let's Talk",n1:"Safa",n2:"Alghfees",more:"More About Me",work_chip:"Selected Work",skills_chip:"Skills",cert_chip:"Certificates",jour_chip:"Journey",about_h1:"Turning Ideas",about_h2:"Into <em>Reality</em>",cta_a:"Got an idea?",cta_b:"Let's make it <em>real</em>",cta_btn:"Let's talk on LinkedIn",cv:"Download CV",nav_about:"About",nav_work:"Work",nav_skills:"Skills",nav_certs:"Certificates",nav_journey:"Journey",nav_contact:"Contact",
 hello:"Hello, I'm",typed_pre:"I build",cta1:"See my work",cta2:"Got an idea? Let's make it real",scroll:"Scroll",tools_h:"Tools I work with",stack_h:"Stack",prog_h:"In progress",st1:"Projects built",st2:"Hackathons & programs",st3:"Certificates",st4:"First place — Enfath",cur_view:"Open",
-intro:"Programming & Computer Science at Qassim University. I build beautiful, functional websites and apps — turning ideas into impactful digital solutions.",
+intro:"Diploma student in Web Development & Databases at Qassim University’s Applied College. I build responsive web experiences and turn real problems into practical digital products.",
 h1:"Web",h2:"Dev",h3:"UI/UX",h4:"Designer",
 side:"EN / عربي · <button onclick='openChat()'>AI chat · Ask about me</button>",
 avail:"Open to internships & freelance",loc:"QASSIM, SA — 2026",email_lbl:"Email",wa_lbl:"Phone",
 about_t:"About Me",
-about_p:"I'm a Programming & Computer Science student who builds <em>websites and apps</em> and lives between <em>design and code</em>. I sketch the experience in Figma, then bring it to life with HTML, CSS, JavaScript, PHP and SQL. I love hackathons — turning a real problem into a working prototype in days, often as <em>team lead</em>.",
+about_p:"I'm studying for a Diploma in <em>Web Development & Databases</em> at Qassim University’s Applied College. I move between <em>design and code</em> — shaping clear user journeys in Figma, then building responsive interfaces and connecting them to data with HTML, CSS, JavaScript, PHP and MySQL. I enjoy turning real problems into working prototypes through hackathons and collaborative teams.",
 work_t:"My <em>Projects</em>",work_s:"My graduation project, full-stack systems, hackathon prototypes and Figma designs — tap any project for details.",
 f_all:"All",f_dev:"Development",f_hack:"Hackathons & Prototypes",f_ui:"UI/UX · Figma",
 skills_t:"My <em>Toolkit</em>",skills_s:"A toolkit organized from interface to database.",
@@ -651,12 +707,12 @@ greet:"Hi! I can tell you about Safa's skills, projects, hackathons or how to re
 fallback:"I'm not sure about that one — try asking about skills, projects, hackathons, design or contact. Or reach Safa directly on LinkedIn!"},
 ar:{nav_home:"الرئيسية",talk:"تواصل معي",n1:"صفاء",n2:"الغفيص",more:"المزيد عني",work_chip:"أعمال مختارة",skills_chip:"المهارات",cert_chip:"الشهادات",jour_chip:"المسيرة",about_h1:"نحوّل الأفكار",about_h2:"إلى <em>واقع</em>",cta_a:"عندك فكرة؟",cta_b:"خلّينا نحولها <em>لواقع</em>",cta_btn:"تواصل معي على لينكدإن",cv:"السيرة الذاتية",nav_about:"نبذة",nav_work:"أعمالي",nav_skills:"المهارات",nav_certs:"الشهادات",nav_journey:"المسيرة",nav_contact:"تواصل",
 hello:"أهلًا، أنا",typed_pre:"أبني",cta1:"شوف أعمالي",cta2:"عندك فكرة؟ خلّينا نحولها لواقع",scroll:"مرّر",tools_h:"الأدوات اللي أشتغل عليها",stack_h:"المهارات",prog_h:"قيد الإنجاز",st1:"مشروع منجز",st2:"هاكاثونات وبرامج",st3:"شهادات",st4:"المركز الأول — إنفاذ",cur_view:"افتح",
-intro:"برمجة وعلوم حاسب بجامعة القصيم. أبني مواقع وتطبيقات جميلة وعملية — وأحوّل الأفكار إلى حلول رقمية مؤثرة.",
+intro:"أدرس دبلوم تطوير الويب وقواعد البيانات في الكلية التطبيقية بجامعة القصيم. أبني تجارب ويب متجاوبة وأحوّل المشكلات الواقعية إلى منتجات رقمية عملية.",
 h1:"مطوّرة",h2:"ويب",h3:"ومصمّمة",h4:"تجربة مستخدم",
 side:"عربي / EN · <button onclick='openChat()'>اسألني عن صفاء</button>",
 avail:"متاحة للتدريب والعمل الحر",loc:"القصيم، السعودية — 2026",email_lbl:"البريد",wa_lbl:"الجوال",
 about_t:"نبذة عني",
-about_p:"طالبة برمجة وعلوم حاسب أبني <em>المواقع والتطبيقات</em> وأعيش بين <em>التصميم والكود</em>. أرسم التجربة على Figma، ثم أحوّلها لواقع بـ HTML وCSS وJavaScript وPHP وSQL. أحب الهاكاثونات — تحويل مشكلة حقيقية لنموذج أولي يشتغل خلال أيام، وغالبًا <em>كقائدة للفريق</em>.",
+about_p:"أدرس دبلوم <em>تطوير الويب وقواعد البيانات</em> في الكلية التطبيقية بجامعة القصيم. أتنقّل بين <em>التصميم والكود</em>؛ أخطط تجربة المستخدم على Figma، ثم أبني واجهات متجاوبة وأربطها بالبيانات باستخدام HTML وCSS وJavaScript وPHP وMySQL. أحب تحويل المشكلات الواقعية إلى نماذج أولية تعمل من خلال الهاكاثونات والعمل الجماعي.",
 work_t:"<em>مشاريعي</em>",work_s:"مشروع تخرجي، أنظمة متكاملة، نماذج أولية للهاكاثونات، وتصاميم Figma — اضغط على أي مشروع للتفاصيل.",
 f_all:"الكل",f_dev:"تطوير",f_hack:"هاكاثونات ونماذج أولية",f_ui:"تصاميم Figma",
 skills_t:"أدواتي <em>ومهاراتي</em>",skills_s:"أدواتي مرتبة من الواجهة إلى قاعدة البيانات.",
@@ -727,16 +783,16 @@ const P=[
  pts:{en:["FURSA Score: gap, growth, demand, competition, stability","Opportunity radar and interactive map","What-if simulator that recalculates the score","Compare opportunities & AI assistant"],ar:["مؤشر فُرصة: الفجوة، النمو، الطلب، المنافسة، الاستقرار","رادار الفرص وخريطة تفاعلية","محاكي What-if يعيد حساب الدرجة","مقارنة الفرص ومساعد ذكي"]}}
 ,{c:"ui",t:{en:"Brewly Coffee",ar:"Brewly Coffee"},cat:{en:"Mobile UI · Figma · Team project",ar:"واجهة تطبيق · Figma · مشروع جماعي"},
  d:{en:"A coffee-ordering app designed in Figma as a university team project, from menu to order confirmation.",ar:"تطبيق طلب قهوة مصمم على Figma كمشروع جامعي جماعي، من القائمة إلى تأكيد الطلب."},
- tags:["Figma","Prototype","Mobile"],
- pts:{en:["Menu & product detail","Cart & order confirmation","Interactive prototype"],ar:["القائمة وتفاصيل المنتج","السلة وتأكيد الطلب","نموذج تفاعلي (Prototype)"]}},
+ tags:["Figma","Prototype","Mobile"],cover:"assets/portfolio/portfolio-gallery-atlas.webp",coverPos:"50%",
+ pts:{en:["Menu & product detail","Cart & order confirmation","Interactive prototype","University team project — designed collaboratively"],ar:["القائمة وتفاصيل المنتج","السلة وتأكيد الطلب","نموذج تفاعلي (Prototype)","مشروع جامعي جماعي — صُمّم بالتعاون مع زميلة"]}},
 {c:"ui",t:{en:"FurnitureCo",ar:"FurnitureCo"},cat:{en:"E-commerce UI · Figma",ar:"واجهة متجر · Figma"},
  d:{en:"A soft pastel furniture-store app: browse sofas, search, view details and add to cart.",ar:"تطبيق متجر أثاث بألوان باستيل ناعمة: تصفح الكنبات والبحث وعرض التفاصيل والإضافة للسلة."},
- tags:["Figma","E-commerce","Mobile"],
- pts:{en:["Home with products, search & prices","Product detail with quantity","Bottom navigation"],ar:["رئيسية بالمنتجات والبحث والأسعار","تفاصيل المنتج مع اختيار الكمية","تنقل سفلي"]}},
+ tags:["Figma","E-commerce","Mobile"],cover:"assets/portfolio/portfolio-gallery-atlas.webp",coverPos:"0%",
+ pts:{en:["Home with products, search & prices","Product detail with quantity","Bottom navigation","Products and detail screens from the original portfolio file"],ar:["رئيسية بالمنتجات والبحث والأسعار","تفاصيل المنتج مع اختيار الكمية","تنقل سفلي","شاشات المنتجات والتفاصيل من ملف الأعمال الأصلي"]}},
 {c:"ui",t:{en:"Mahami | مهامي",ar:"مهامي"},cat:{en:"Arabic RTL UI · Figma",ar:"واجهة عربية · Figma"},
  d:{en:"An Arabic (RTL) task-management app: add tasks, filter by status and track your progress with stats.",ar:"تطبيق عربي لإدارة المهام: إضافة مهام، تصفية حسب الحالة، ومتابعة الإنجاز بالإحصائيات."},
- tags:["Figma","RTL","Productivity"],
- pts:{en:["Add task with category & due date","All / In progress / Done tabs","Stats with calendar & counters"],ar:["إضافة مهمة بتصنيف وتاريخ استحقاق","تبويبات الكل / قيد التنفيذ / مكتملة","إحصائياتي مع تقويم وعدادات"]}}
+ tags:["Figma","RTL","Productivity"],cover:"assets/portfolio/portfolio-gallery-atlas.webp",coverPos:"100%",
+ pts:{en:["Add task with category & due date","All / In progress / Done tabs","Statistics, calendar and task counters","Arabic-first right-to-left interface"],ar:["إضافة مهمة بتصنيف وتاريخ استحقاق","تبويبات الكل / قيد التنفيذ / مكتملة","إحصائيات وتقويم وعدادات للمهام","واجهة عربية صُممت باتجاه من اليمين إلى اليسار"]}}
 ];
 
 const HR={en:"HRDF e-Training (Doroob)",ar:"التدريب الإلكتروني — صندوق تنمية الموارد البشرية (دروب)"};
@@ -812,7 +868,7 @@ function render(){
   $("#projects").innerHTML=P.map((p,i)=>`<div class="proj ${p.grad||p.win?'grad':''} ${F!=='all'&&p.c!==F?'hide':''}" data-p="${i}">
     <div class="n">${String(i+1).padStart(2,"0")}</div>
     <div>${p.grad?`<span class="badge">${L==="ar"?"مشروع التخرج":"Graduation Project"}</span>`:""}${p.win?`<span class="badge win">${L==="ar"?"المركز الأول":"1st Place"}</span>`:""}<h3>${p.t[L]}<span class="cat">${p.cat[L]}</span></h3></div>
-    <div class="pd"><p>${p.d[L]}</p><div class="tags">${p.tags.map(t=>`<span>${t}</span>`).join("")}</div></div>
+    <div class="pd"><p>${p.d[L]}</p><div class="tags">${p.tags.map(t=>`<span>${t}</span>`).join("")}</div>${p.cover?`<div class="proj-media" role="img" aria-label="${p.t[L]} — ${L==="ar"?"معاينة من الشاشات الأصلية":"preview from original screens"}" style="background-image:url('${p.cover}');background-position:${p.coverPos} center"></div>`:""}</div>
     <button class="arrow" aria-label="${L==='ar'?'تفاصيل المشروع':'Project details'}">→</button></div>`).join("");
   $("#skillsGrid").innerHTML=SK.map(s=>`<div class="sk glowc"><div class="ic">${s.i}</div><h4>${s.t[L]}</h4><ul>${s.l.map(x=>SKI[x]?`<li class="wi"><img src="${ICONS[SKI[x]]}" alt="">${x}</li>`:`<li>${x}</li>`).join("")}</ul></div>`).join("");
   const cc=(c,pr)=>`<div class="cert tilt glowc ${pr?'prog':''}"><div><div class="ic2">${pr?'◔':'✦'}</div><h5>${c.n[L]}</h5>${c.by?`<div class="by">${c.by[L]}</div>`:""}</div><div><div class="meta"><span class="k">${c.k[L]}</span></div>${pr?'<div class="pbar"><i></i></div>':''}</div></div>`;
@@ -826,7 +882,7 @@ function render(){
 $("#langBtn").onclick=()=>{L=L==="en"?"ar":"en";try{localStorage.setItem("safa_lang",L)}catch(e){}render()};
 $("#filters").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;F=b.dataset.f;render()});
 $("#projects").addEventListener("click",e=>{if(!e.target.closest(".arrow"))return;const r=e.target.closest(".proj");if(!r)return;const p=P[r.dataset.p];
-  $("#mbody").innerHTML=`<span class="cat" style="color:var(--rose);font-size:13px;font-weight:600">${p.cat[L]}</span><h3>${p.t[L]}</h3><p style="color:var(--muted)">${p.d[L]}</p><ul>${p.pts[L].map(x=>`<li>${x}</li>`).join("")}</ul><div class="tags" style="margin-top:22px">${p.tags.map(t=>`<span>${t}</span>`).join("")}</div>${p.link?`<a href="${p.link}" target="_blank" rel="noopener" class="pl">${L==="ar"?"جرّب النموذج ↗":"Try the prototype ↗"}</a>`:""}`;
+  $("#mbody").innerHTML=`${p.cover?`<div class="project-gallery" role="img" aria-label="${p.t[L]} — ${L==="ar"?"لقطات من التصميم الأصلي":"original design screenshots"}" style="background-image:url('${p.cover}');background-position:${p.coverPos} center"></div>`:""}<span class="cat" style="color:var(--rose);font-size:13px;font-weight:600">${p.cat[L]}</span><h3>${p.t[L]}</h3><p style="color:var(--muted)">${p.d[L]}</p><ul>${p.pts[L].map(x=>`<li>${x}</li>`).join("")}</ul><div class="tags" style="margin-top:22px">${p.tags.map(t=>`<span>${t}</span>`).join("")}</div>${p.link?`<a href="${p.link}" target="_blank" rel="noopener" class="pl">${L==="ar"?"جرّب النموذج ↗":"Try the prototype ↗"}</a>`:""}`;
   $("#modal").classList.add("open")});
 $("#mx").onclick=()=>$("#modal").classList.remove("open");
 $("#modal").onclick=e=>{if(e.target.id==="modal")$("#modal").classList.remove("open")};
